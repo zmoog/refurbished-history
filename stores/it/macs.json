@@ -77,17 +77,6 @@
     "model": "fdvh4t"
   },
   {
-    "name": "MacBook Air 15\" ricondizionato con chip Apple M5, CPU 10\u2010core e GPU 10\u2010core - Celeste",
-    "family": "mac",
-    "store": "it",
-    "url": "https://www.apple.com/it/shop/product/fdvq4t/a",
-    "price": 1479.0,
-    "previous_price": 1749.0,
-    "savings_price": 270.0,
-    "saving_percentage": 0.15437392795883362,
-    "model": "fdvq4t"
-  },
-  {
     "name": "iMac 24\" ricondizionato con chip Apple M4, CPU 8\u2010core e GPU 8\u2010core, Gigabit Ethernet - Arancione",
     "family": "mac",
     "store": "it",
@@ -220,28 +209,6 @@
     "model": "g1e53t"
   },
   {
-    "name": "MacBook Air 13\" ricondizionato con chip Apple M5, CPU 10\u2010core e GPU 10\u2010core - Galassia",
-    "family": "mac",
-    "store": "it",
-    "url": "https://www.apple.com/it/shop/product/fdhd4t/a",
-    "price": 1699.0,
-    "previous_price": 1999.0,
-    "savings_price": 300.0,
-    "saving_percentage": 0.1500750375187594,
-    "model": "fdhd4t"
-  },
-  {
-    "name": "MacBook Air 13\" ricondizionato con chip Apple M5, CPU 10\u2010core e GPU 10\u2010core - Mezzanotte",
-    "family": "mac",
-    "store": "it",
-    "url": "https://www.apple.com/it/shop/product/fdhg4t/a",
-    "price": 1699.0,
-    "previous_price": 1999.0,
-    "savings_price": 300.0,
-    "saving_percentage": 0.1500750375187594,
-    "model": "fdhg4t"
-  },
-  {
     "name": "Apple Studio Display ricondizionato, vetro standard, sostegno a inclinazione e altezza regolabili",
     "family": "mac",
     "store": "it",
@@ -319,28 +286,6 @@
     "model": "fyjj3t"
   },
   {
-    "name": "iMac 24\" ricondizionato con chip Apple M4, CPU 8\u2010core e GPU 8\u2010core - Viola",
-    "family": "mac",
-    "store": "it",
-    "url": "https://www.apple.com/it/shop/product/g1e72t/a/iMac-24-pollici-ricondizionato-con-chip-Apple-M4-CPU-8-core-e-GPU-8-core-Viola",
-    "price": 1919.0,
-    "previous_price": 1919.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1e72t"
-  },
-  {
-    "name": "MacBook Air 15\" ricondizionato con chip Apple M5, CPU 10\u2010core e GPU 10\u2010core - Argento",
-    "family": "mac",
-    "store": "it",
-    "url": "https://www.apple.com/it/shop/product/fdvc4t/a",
-    "price": 1949.0,
-    "previous_price": 2299.0,
-    "savings_price": 350.0,
-    "saving_percentage": 0.15224010439321445,
-    "model": "fdvc4t"
-  },
-  {
     "name": "iMac 24\" ricondizionato con chip Apple M4, CPU 10\u2010core e GPU 10\u2010core, Gigabit Ethernet - Argento",
     "family": "mac",
     "store": "it",
@@ -361,6 +306,28 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1eu0t"
+  },
+  {
+    "name": "MacBook Pro 14\" ricondizionato con chip Apple M4 Pro, CPU 12\u2010core e GPU 16\u2010core - Argento",
+    "family": "mac",
+    "store": "it",
+    "url": "https://www.apple.com/it/shop/product/fx2e3t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M4-Pro-CPU-12%E2%80%91core-e-GPU-16%E2%80%91core-Argento",
+    "price": 2129.0,
+    "previous_price": 2129.0,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "fx2e3t"
+  },
+  {
+    "name": "MacBook Pro 14\" ricondizionato con chip Apple M4 Pro, CPU 12\u2010core e GPU 16\u2010core - Nero siderale",
+    "family": "mac",
+    "store": "it",
+    "url": "https://www.apple.com/it/shop/product/fx2h3t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M4-Pro-CPU-12%E2%80%91core-e-GPU-16%E2%80%91core-Nero-siderale",
+    "price": 2129.0,
+    "previous_price": 2129.0,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "fx2h3t"
   },
   {
     "name": "iMac 24\" ricondizionato con chip Apple M4, CPU 10\u2010core e GPU 10\u2010core, Gigabit Ethernet - Argento",
@@ -418,6 +385,28 @@
     "model": "g1k30t"
   },
   {
+    "name": "MacBook Pro 14\" ricondizionato con chip Apple M5 Pro, CPU 15\u2010core e GPU 16\u2010core - Argento",
+    "family": "mac",
+    "store": "it",
+    "url": "https://www.apple.com/it/shop/product/fgdn4t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M5-Pro-CPU-15%E2%80%91core-e-GPU-16%E2%80%91core-Argento",
+    "price": 2539.0,
+    "previous_price": 2999.0,
+    "savings_price": 460.0,
+    "saving_percentage": 0.1533844614871624,
+    "model": "fgdn4t"
+  },
+  {
+    "name": "MacBook Pro 14\" ricondizionato con chip Apple M5 Pro, CPU 15\u2010core e GPU 16\u2010core - Nero siderale",
+    "family": "mac",
+    "store": "it",
+    "url": "https://www.apple.com/it/shop/product/fgdr4t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M5-Pro-CPU-15%E2%80%91core-e-GPU-16%E2%80%91core-Nero-siderale",
+    "price": 2539.0,
+    "previous_price": 2999.0,
+    "savings_price": 460.0,
+    "saving_percentage": 0.1533844614871624,
+    "model": "fgdr4t"
+  },
+  {
     "name": "iMac 24\" ricondizionato con chip Apple M4, CPU 10\u2010core e GPU 10\u2010core, Gigabit Ethernet - Argento",
     "family": "mac",
     "store": "it",
@@ -449,17 +438,6 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1mlat"
-  },
-  {
-    "name": "MacBook Pro 14\" ricondizionato con chip Apple M5 Pro, CPU 15\u2010core e GPU 16\u2010core - Argento",
-    "family": "mac",
-    "store": "it",
-    "url": "https://www.apple.com/it/shop/product/g1mhet/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M5-Pro-CPU-15%E2%80%91core-e-GPU-16%E2%80%91core-Argento",
-    "price": 3099.0,
-    "previous_price": 3099.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1mhet"
   },
   {
     "name": "iMac 24\" ricondizionato con chip Apple M4, CPU 10\u2010core e GPU 10\u2010core, Gigabit Ethernet, vetro con nanotexture - Giallo",
