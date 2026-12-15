@@ -55,17 +55,6 @@
     "model": "fu9d3ch"
   },
   {
-    "name": "\u7ffb\u65b0 MacBook Neo (Apple A18 Pro \u82af\u7247,\u5e26\u6709\u89e6\u63a7 ID) - \u94f6\u8272",
-    "family": "mac",
-    "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/fhfc4ch/a",
-    "price": 5399,
-    "previous_price": 5399,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "fhfc4ch"
-  },
-  {
     "name": "\u7ffb\u65b0 MacBook Neo (Apple A18 Pro \u82af\u7247,\u5e26\u6709\u89e6\u63a7 ID) - \u67d1\u6a58\u9ec4\u8272",
     "family": "mac",
     "store": "cn",
@@ -75,6 +64,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fhfe4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 MacBook Neo (Apple A18 Pro \u82af\u7247,\u5e26\u6709\u89e6\u63a7 ID) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/fhfc4ch/a",
+    "price": 5399,
+    "previous_price": 5399,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "fhfc4ch"
   },
   {
     "name": "\u7ffb\u65b0 MacBook Neo (Apple A18 Pro \u82af\u7247,\u5e26\u6709\u89e6\u63a7 ID) - \u975b\u84dd\u8272",
@@ -110,6 +110,28 @@
     "model": "fu9e3ch"
   },
   {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 8 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u7070\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15s3ch/a",
+    "price": 6499,
+    "previous_price": 6499,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15s3ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 8 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15w3ch/a",
+    "price": 6499,
+    "previous_price": 6499,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15w3ch"
+  },
+  {
     "name": "\u7ffb\u65b0 Mac mini Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3",
     "family": "mac",
     "store": "cn",
@@ -119,6 +141,61 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fcyt4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u7070\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15t2ch/a",
+    "price": 7699,
+    "previous_price": 7699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15t2ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15x2ch/a",
+    "price": 7699,
+    "previous_price": 7699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15x2ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15ydch/a",
+    "price": 7699,
+    "previous_price": 7699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15ydch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15z2ch/a",
+    "price": 7699,
+    "previous_price": 7699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15z2ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1612ch/a",
+    "price": 7699,
+    "previous_price": 7699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1612ch"
   },
   {
     "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5929\u84dd\u8272",
@@ -165,17 +242,6 @@
     "model": "fw1l3ch"
   },
   {
-    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 8 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
-    "family": "mac",
-    "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/fdh74ch/a",
-    "price": 8499,
-    "previous_price": 8499,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "fdh74ch"
-  },
-  {
     "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 8 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
     "family": "mac",
     "store": "cn",
@@ -185,6 +251,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fdha4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 8 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/fdh74ch/a",
+    "price": 8499,
+    "previous_price": 8499,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "fdh74ch"
   },
   {
     "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 8 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
@@ -207,6 +284,28 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fdhh4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15z5ch/a",
+    "price": 8999,
+    "previous_price": 8999,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15z5ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1l00ch/a",
+    "price": 9099,
+    "previous_price": 9099,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1l00ch"
   },
   {
     "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5929\u84dd\u8272",
@@ -251,6 +350,28 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fw1m3ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u7070\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g15t3ch/a",
+    "price": 9699,
+    "previous_price": 9699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g15t3ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1613ch/a",
+    "price": 9699,
+    "previous_price": 9699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1613ch"
   },
   {
     "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
@@ -363,6 +484,17 @@
     "model": "fdhj4ch"
   },
   {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1l01ch/a",
+    "price": 10399,
+    "previous_price": 10399,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1l01ch"
+  },
+  {
     "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
     "family": "mac",
     "store": "cn",
@@ -451,15 +583,15 @@
     "model": "fc7d4ch"
   },
   {
-    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 \u82af\u7247 (\u914d\u200d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u9ed1\u8272",
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
     "family": "mac",
     "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/fde04ch/a",
-    "price": 10999,
-    "previous_price": 10999,
+    "url": "https://www.apple.com.cn/shop/product/g1616ch/a",
+    "price": 10899,
+    "previous_price": 10899,
     "savings_price": 0,
     "saving_percentage": 0.0,
-    "model": "fde04ch"
+    "model": "g1616ch"
   },
   {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 \u82af\u7247 (\u914d\u200d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
@@ -471,6 +603,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fde44ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 \u82af\u7247 (\u914d\u200d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u9ed1\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/fde04ch/a",
+    "price": 10999,
+    "previous_price": 10999,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "fde04ch"
   },
   {
     "name": "\u7ffb\u65b0 24 \u82f1\u5bf8 iMac Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3 - \u94f6\u8272",
@@ -515,6 +658,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fyjk3ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1lq0ch/a",
+    "price": 11499,
+    "previous_price": 11499,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1lq0ch"
   },
   {
     "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
@@ -581,6 +735,28 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fdhk4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1l02ch/a",
+    "price": 11699,
+    "previous_price": 11699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1l02ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5929\u84dd\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1l92ch/a",
+    "price": 11699,
+    "previous_price": 11699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1l92ch"
   },
   {
     "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
@@ -748,6 +924,17 @@
     "model": "g1ev1ch"
   },
   {
+    "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1lw1ch/a",
+    "price": 12699,
+    "previous_price": 12699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1lw1ch"
+  },
+  {
     "name": "\u7ffb\u65b0 Studio Display - \u6807\u51c6\u73bb\u7483\u9762\u677f - \u53ef\u8c03\u503e\u659c\u5ea6\u53ca\u9ad8\u5ea6\u7684\u652f\u67b6",
     "family": "mac",
     "store": "cn",
@@ -779,6 +966,28 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fde54ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1l82ch/a",
+    "price": 12999,
+    "previous_price": 12999,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1l82ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5929\u84dd\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1lb2ch/a",
+    "price": 12999,
+    "previous_price": 12999,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1lb2ch"
   },
   {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u6df1\u7a7a\u9ed1\u8272",
@@ -913,17 +1122,6 @@
     "model": "g1es2ch"
   },
   {
-    "name": "\u7ffb\u65b0 Mac mini Apple M4 Pro \u82af\u7247 (\u914d\u5907 14 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3",
-    "family": "mac",
-    "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/g1jv5ch/a",
-    "price": 13799,
-    "previous_price": 13799,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1jv5ch"
-  },
-  {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 \u82af\u7247 (\u914d\u200d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u6df1\u7a7a\u9ed1\u8272",
     "family": "mac",
     "store": "cn",
@@ -955,6 +1153,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fyjj3ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 13 \u82f1\u5bf8 MacBook Air Apple M2 \u82af\u7247 (\u914d\u5907 8 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5348\u591c\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1617ch/a",
+    "price": 14099,
+    "previous_price": 14099,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1617ch"
   },
   {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 \u82af\u7247 (\u914d\u200d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u9ed1\u8272",
@@ -999,6 +1208,28 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1eu0ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u661f\u5149\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1lv2ch/a",
+    "price": 14699,
+    "previous_price": 14699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1lv2ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 15 \u82f1\u5bf8 MacBook Air Apple M5 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u5929\u84dd\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1m22ch/a",
+    "price": 14699,
+    "previous_price": 14699,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1m22ch"
   },
   {
     "name": "\u7ffb\u65b0 Studio Display - \u7eb3\u7c73\u7eb9\u7406\u73bb\u7483\u9762\u677f - \u53ef\u8c03\u503e\u659c\u5ea6\u53ca\u9ad8\u5ea6\u7684\u652f\u67b6",
@@ -1078,17 +1309,6 @@
     "model": "frx73ch"
   },
   {
-    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
-    "family": "mac",
-    "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/fgdn4ch/a",
-    "price": 16999,
-    "previous_price": 16999,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "fgdn4ch"
-  },
-  {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u9ed1\u8272",
     "family": "mac",
     "store": "cn",
@@ -1100,15 +1320,15 @@
     "model": "fgdr4ch"
   },
   {
-    "name": "\u7ffb\u65b0 24 \u82f1\u5bf8 iMac Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3 - \u7eff\u8272",
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
     "family": "mac",
     "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/g1k35ch/a",
+    "url": "https://www.apple.com.cn/shop/product/fgdn4ch/a",
     "price": 16999,
     "previous_price": 16999,
     "savings_price": 0,
     "saving_percentage": 0.0,
-    "model": "g1k35ch"
+    "model": "fgdn4ch"
   },
   {
     "name": "\u7ffb\u65b0 24 \u82f1\u5bf8 iMac Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3 - \u7c89\u8272",
@@ -1153,6 +1373,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fx2j3ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u6df1\u7a7a\u9ed1\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1ml0ch/a",
+    "price": 17999,
+    "previous_price": 17999,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1ml0ch"
   },
   {
     "name": "\u7ffb\u65b0 24 \u82f1\u5bf8 iMac Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u4ee5\u53ca\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3\u548c\u7eb3\u7c73\u7eb9\u7406\u73bb\u7483\u9762\u677f - \u94f6\u8272",
@@ -1221,17 +1452,6 @@
     "model": "g1k13ch"
   },
   {
-    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u94f6\u8272",
-    "family": "mac",
-    "store": "cn",
-    "url": "https://www.apple.com.cn/shop/product/g1mh5ch/a",
-    "price": 19199,
-    "previous_price": 19199,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1mh5ch"
-  },
-  {
     "name": "\u7ffb\u65b0 24 \u82f1\u5bf8 iMac Apple M4 \u82af\u7247 (\u914d\u5907 10 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 10 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u4ee5\u53ca\u5343\u5146\u4ee5\u592a\u7f51\u7aef\u53e3\u548c\u7eb3\u7c73\u7eb9\u7406\u73bb\u7483\u9762\u677f - \u94f6\u8272",
     "family": "mac",
     "store": "cn",
@@ -1274,6 +1494,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1mlach"
+  },
+  {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u6df1\u7a7a\u9ed1\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1mlech/a",
+    "price": 20799,
+    "previous_price": 20799,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1mlech"
   },
   {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u6df1\u7a7a\u9ed1\u8272",
@@ -1331,6 +1562,17 @@
     "model": "g1k52ch"
   },
   {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 15 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 16 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1mhfch/a",
+    "price": 21799,
+    "previous_price": 21799,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1mhfch"
+  },
+  {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
     "family": "mac",
     "store": "cn",
@@ -1351,6 +1593,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fgdt4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1mh6ch/a",
+    "price": 22099,
+    "previous_price": 22099,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1mh6ch"
   },
   {
     "name": "\u7ffb\u65b0 16 \u82f1\u5bf8 MacBook Pro Apple M4 Pro \u82af\u7247 (\u914d\u5907 14 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
@@ -1452,6 +1705,17 @@
     "model": "fx303ch"
   },
   {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u94f6\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1mj3ch/a",
+    "price": 26899,
+    "previous_price": 26899,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1mj3ch"
+  },
+  {
     "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Pro \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 20 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u6df1\u7a7a\u9ed1\u8272",
     "family": "mac",
     "store": "cn",
@@ -1483,6 +1747,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "fgdu4ch"
+  },
+  {
+    "name": "\u7ffb\u65b0 14 \u82f1\u5bf8 MacBook Pro Apple M5 Max \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 32 \u6838\u56fe\u5f62\u5904\u7406\u5668) \u548c\u7eb3\u7c73\u7eb9\u7406\u663e\u793a\u5c4f - \u6df1\u7a7a\u9ed1\u8272",
+    "family": "mac",
+    "store": "cn",
+    "url": "https://www.apple.com.cn/shop/product/g1mn0ch/a",
+    "price": 29899,
+    "previous_price": 29899,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1mn0ch"
   },
   {
     "name": "\u7ffb\u65b0 16 \u82f1\u5bf8 MacBook Pro Apple M5 Max \u82af\u7247 (\u914d\u5907 18 \u6838\u4e2d\u592e\u5904\u7406\u5668\u548c 32 \u6838\u56fe\u5f62\u5904\u7406\u5668) - \u94f6\u8272",
