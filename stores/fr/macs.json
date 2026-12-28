@@ -1,16 +1,5 @@
 [
   {
-    "name": "MacBook Air 13 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs \u2013 Bleu ciel",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/fc6u4f/a/macbook-air-13-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-bleu-ciel",
-    "price": 1099.0,
-    "previous_price": 1099.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "fc6u4f"
-  },
-  {
     "name": "Mac mini reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs, GPU 10 c\u0153urs et Gigabit Ethernet",
     "family": "mac",
     "store": "fr",
@@ -33,15 +22,15 @@
     "model": "g1ct1f"
   },
   {
-    "name": "MacBook Air 13 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs \u2013 Bleu ciel",
+    "name": "Studio Display Apple reconditionne\u0301, verre standard, support a\u0300 inclinaison re\u0301glable",
     "family": "mac",
     "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/g1h80f/a/macbook-air-13-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-bleu-ciel",
-    "price": 1379.0,
-    "previous_price": 1379.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1h80f"
+    "url": "https://www.apple.com/fr/shop/product/fyjg3f/a/Studio-Display-Apple-reconditionn%C3%A9-verre-standard-support-%C3%A0-inclinaison-r%C3%A9glable",
+    "price": 1309.0,
+    "previous_price": 1699.0,
+    "savings_price": 390.0,
+    "saving_percentage": 0.22954679223072397,
+    "model": "fyjg3f"
   },
   {
     "name": "MacBook Air 13 pouces reconditionne\u0301 avec puce Apple M2, CPU 8 c\u0153urs et GPU 10 c\u0153urs - Gris side\u0301ral",
@@ -99,17 +88,6 @@
     "model": "fdvd4f"
   },
   {
-    "name": "MacBook Air 15 pouces reconditionne\u0301 avec puce Apple M5, CPU 10 c\u0153urs et GPU 10 c\u0153urs \u2013 Minuit",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/fdvh4f/a",
-    "price": 1439.0,
-    "previous_price": 1699.0,
-    "savings_price": 260.0,
-    "saving_percentage": 0.15303119482048264,
-    "model": "fdvh4f"
-  },
-  {
     "name": "MacBook Air 15 pouces reconditionne\u0301 avec puce Apple M5, CPU 10 c\u0153urs et GPU 10 c\u0153urs \u2013 Bleu ciel",
     "family": "mac",
     "store": "fr",
@@ -119,6 +97,17 @@
     "savings_price": 260.0,
     "saving_percentage": 0.15303119482048264,
     "model": "fdvq4f"
+  },
+  {
+    "name": "Studio Display Apple reconditionne\u0301, verre nano-texture\u0301, support a\u0300 inclinaison re\u0301glable",
+    "family": "mac",
+    "store": "fr",
+    "url": "https://www.apple.com/fr/shop/product/fyjk3f/a/Studio-Display-Apple-reconditionn%C3%A9-verre-nano-textur%C3%A9-support-%C3%A0-inclinaison-r%C3%A9glable",
+    "price": 1569.0,
+    "previous_price": 1999.0,
+    "savings_price": 430.0,
+    "saving_percentage": 0.21510755377688845,
+    "model": "fyjk3f"
   },
   {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Argent",
@@ -286,6 +275,17 @@
     "model": "fwv03f"
   },
   {
+    "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Orange",
+    "family": "mac",
+    "store": "fr",
+    "url": "https://www.apple.com/fr/shop/product/fwv93f/a/imac-24-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-gigabit-ethernet-orange",
+    "price": 1789.0,
+    "previous_price": 2099.0,
+    "savings_price": 310.0,
+    "saving_percentage": 0.14768937589328252,
+    "model": "fwv93f"
+  },
+  {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Jaune",
     "family": "mac",
     "store": "fr",
@@ -363,6 +363,17 @@
     "model": "g1e42f"
   },
   {
+    "name": "Studio Display Apple reconditionne\u0301, verre nano-texture\u0301, support a\u0300 inclinaison et hauteur re\u0301glables",
+    "family": "mac",
+    "store": "fr",
+    "url": "https://www.apple.com/fr/shop/product/fyjj3f/a/Studio-Display-Apple-reconditionn%C3%A9-verre-nano-textur%C3%A9-support-%C3%A0-inclinaison-et-hauteur-r%C3%A9glables",
+    "price": 1909.0,
+    "previous_price": 2399.0,
+    "savings_price": 490.0,
+    "saving_percentage": 0.20425177157148813,
+    "model": "fyjj3f"
+  },
+  {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Argent",
     "family": "mac",
     "store": "fr",
@@ -394,17 +405,6 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1eq2f"
-  },
-  {
-    "name": "MacBook Pro 14 pouces reconditionne\u0301 avec puce Apple M5, CPU 10 c\u0153urs, GPU 10 c\u0153urs et e\u0301cran nano-texture\u0301 - Noir side\u0301ral",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/g1kj2f/a/MacBook-Pro-14-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-CPU-10-c%C5%93urs-GPU-10-c%C5%93urs-et-%C3%A9cran-nano-textur%C3%A9-Noir-sid%C3%A9ral",
-    "price": 1989.0,
-    "previous_price": 1989.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1kj2f"
   },
   {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Argent",
@@ -473,6 +473,17 @@
     "model": "g1k54f"
   },
   {
+    "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet, e\u0301cran nano-texture\u0301 - Bleu",
+    "family": "mac",
+    "store": "fr",
+    "url": "https://www.apple.com/fr/shop/product/g1k57f/a/imac-24-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-gigabit-ethernet-%C3%A9cran-nano-textur%C3%A9-bleu",
+    "price": 2159.0,
+    "previous_price": 2159.0,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1k57f"
+  },
+  {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Mauve",
     "family": "mac",
     "store": "fr",
@@ -495,17 +506,6 @@
     "model": "g1k10f"
   },
   {
-    "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Jaune",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/g1k20f/a/imac-24-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-gigabit-ethernet-jaune",
-    "price": 2259.0,
-    "previous_price": 2259.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1k20f"
-  },
-  {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Vert",
     "family": "mac",
     "store": "fr",
@@ -526,6 +526,17 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1k50f"
+  },
+  {
+    "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Rose",
+    "family": "mac",
+    "store": "fr",
+    "url": "https://www.apple.com/fr/shop/product/g1k60f/a/imac-24-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-gigabit-ethernet-rose",
+    "price": 2259.0,
+    "previous_price": 2259.0,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1k60f"
   },
   {
     "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Mauve",
@@ -660,17 +671,6 @@
     "model": "g1k61f"
   },
   {
-    "name": "Mac mini reconditionne\u0301 avec puce Apple M4 Pro, CPU 14 c\u0153urs, GPU 20 c\u0153urs et Gigabit Ethernet",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/g1jv7f/a/Mac-mini-reconditionn%C3%A9-avec-puce-Apple-M4-Pro-CPU-14-c%C5%93urs-GPU-20-c%C5%93urs-et-Gigabit-Ethernet",
-    "price": 2639.0,
-    "previous_price": 2639.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1jv7f"
-  },
-  {
     "name": "MacBook Pro 14 pouces reconditionne\u0301 avec puce Apple M5, CPU 10 c\u0153urs, GPU 10 c\u0153urs - Noir side\u0301ral",
     "family": "mac",
     "store": "fr",
@@ -702,6 +702,17 @@
     "savings_price": 510.0,
     "saving_percentage": 0.1500441306266549,
     "model": "fgea4f"
+  },
+  {
+    "name": "iMac 24 pouces reconditionne\u0301 avec puce Apple M4, CPU 10 c\u0153urs et GPU 10 c\u0153urs, Gigabit Ethernet - Argent",
+    "family": "mac",
+    "store": "fr",
+    "url": "https://www.apple.com/fr/shop/product/g1k16f/a/imac-24-pouces-reconditionn%C3%A9-avec-puce-apple-m4-cpu-10-c%C5%93urs-et-gpu-10-c%C5%93urs-gigabit-ethernet-argent",
+    "price": 2899.0,
+    "previous_price": 2899.0,
+    "savings_price": 0,
+    "saving_percentage": 0.0,
+    "model": "g1k16f"
   },
   {
     "name": "MacBook Pro 14 pouces reconditionne\u0301 avec puce Apple M5 Pro, CPU 15 c\u0153urs et GPU 16 c\u0153urs - Argent",
@@ -801,17 +812,6 @@
     "savings_price": 560.0,
     "saving_percentage": 0.15139226818058935,
     "model": "fgdp4f"
-  },
-  {
-    "name": "MacBook Pro 14 pouces reconditionne\u0301 avec puce Apple M5 Pro, CPU 18 c\u0153urs et GPU 20 c\u0153urs - Noir side\u0301ral",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/fgdt4f/a/MacBook-Pro-14-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-Pro-CPU-18-c%C5%93urs-et-GPU-20-c%C5%93urs-Noir-sid%C3%A9ral",
-    "price": 3139.0,
-    "previous_price": 3699.0,
-    "savings_price": 560.0,
-    "saving_percentage": 0.15139226818058935,
-    "model": "fgdt4f"
   },
   {
     "name": "Studio Display XDR reconditionne\u0301 \u2013 Verre nano-texture\u0301 \u2013 Support a\u0300 inclinaison et hauteur re\u0301glables",
@@ -1188,17 +1188,6 @@
     "model": "g1mybf"
   },
   {
-    "name": "MacBook Pro 16 pouces reconditionne\u0301 avec puce Apple M5 Max, CPU 18 c\u0153urs, GPU 40 c\u0153urs et e\u0301cran nano-texture\u0301 - Noir side\u0301ral",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/g1n24f/a/MacBook-Pro-16-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-Max-CPU-18-c%C5%93urs-GPU-40-c%C5%93urs-et-%C3%A9cran-nano-textur%C3%A9-Noir-sid%C3%A9ral",
-    "price": 5349.0,
-    "previous_price": 5349.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1n24f"
-  },
-  {
     "name": "MacBook Pro 16 pouces reconditionne\u0301 avec puce Apple M4 Max, CPU 16 c\u0153urs, GPU 40 c\u0153urs et e\u0301cran nano-texture\u0301 - Noir side\u0301ral",
     "family": "mac",
     "store": "fr",
@@ -1263,16 +1252,5 @@
     "savings_price": 0,
     "saving_percentage": 0.0,
     "model": "g1fwnf"
-  },
-  {
-    "name": "MacBook Pro 16 pouces reconditionne\u0301 avec puce Apple M5 Max, CPU 18 c\u0153urs, GPU 40 c\u0153urs et e\u0301cran nano-texture\u0301 - Noir side\u0301ral",
-    "family": "mac",
-    "store": "fr",
-    "url": "https://www.apple.com/fr/shop/product/g1n29f/a/MacBook-Pro-16-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-Max-CPU-18-c%C5%93urs-GPU-40-c%C5%93urs-et-%C3%A9cran-nano-textur%C3%A9-Noir-sid%C3%A9ral",
-    "price": 9649.0,
-    "previous_price": 9649.0,
-    "savings_price": 0,
-    "saving_percentage": 0.0,
-    "model": "g1n29f"
   }
 ]
